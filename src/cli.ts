@@ -24937,6 +24937,10 @@ if (__entrySubcommand) {
     await import('./lark-tool-runner.js');
     process.exit(process.exitCode ?? 0);
   }
+  else if (__entrySubcommand === 'oncall-trace-bytedcli-runner') {
+    await import('./oncall-trace-bytedcli-runner.js');
+    process.exit(process.exitCode ?? 0);
+  }
   else if (__entrySubcommand === 'bytedcli-exec-runner') {
     process.exit(await (await import('./cli/bytedcli-exec.js')).runBytedcliExecEntry(process.argv.slice(3)));
   }
